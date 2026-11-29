@@ -1,0 +1,6 @@
+newmtl brain
+Ka 0.22 0.12 0.13
+Kd 0.76 0.52 0.54
+Ks 0.22 0.20 0.20
+Ns 38
+d brain_diffuse.png

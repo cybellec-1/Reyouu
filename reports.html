@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RE:YOU — Reports & Audit</title><link rel="stylesheet" href="css/style.css"><meta name="theme-color" content="#0b0715"><link rel="manifest" href="manifest.webmanifest"></head><body data-page="reports">
+<div class="shell"><aside class="sidebar"><a class="brand" href="index.html"><div class="brandmark">R</div><div><strong>RE:YOU</strong><small>NEURAL IDENTITY INTERFACE</small></div></a><div><div class="nav-label">RESEARCH INTERFACE</div><nav class="nav"><a data-page="overview" href="index.html"><span class="ico">⌂</span>Overview</a><a data-page="brain" href="brain.html"><span class="ico">▣</span>Neuralink Lab</a><a data-page="configure" href="configure.html"><span class="ico">☷</span>Identity Studio</a><a data-page="library" href="library.html"><span class="ico">▤</span>Trait Library</a><a data-page="conditioning" href="conditioning.html"><span class="ico">◎</span>Social Expectations</a><a data-page="research" href="research.html"><span class="ico">◫</span>Analysis</a><a data-page="reports" href="reports.html"><span class="ico">▧</span>Reports & Audit</a></nav></div></aside>
+<main>
+<div class="topline"><div class="eyebrow">RE:YOU / REPORTS</div><div class="topline-right"><span class="status">● SAVED PROFILES</span><div class="avatar">RY</div></div></div>
+<h1>Reports</h1>
+<p class="lead">Choose the profile you saved in Neuralink Lab, then download its report.</p>
+<div class="card report-picker" style="max-width:760px;margin-top:24px">
+  <div class="eyebrow">YOUR SAVED PROFILES</div>
+  <div class="report-picker-row" style="margin-top:14px">
+    <div style="flex:1"><label for="profileSelect">Implant ID</label><select id="profileSelect"><option value="">No saved profiles yet</option></select></div>
+    <button class="btn ghost" id="refreshProfiles" type="button">Refresh</button>
+  </div>
+  <p class="mono" id="profileHint">After applying a configuration in Neuralink Lab, its ID will appear here.</p>
+  <div class="actions" style="margin-top:16px">
+    <button class="btn primary" id="generatePdf" type="button">Download report as PDF</button>
+    <a class="btn ghost" href="brain.html">Go to Neuralink Lab</a>
+  </div>
+</div>
+<div class="card" style="max-width:760px;margin-top:16px">
+  <h3>What will be in the report?</h3>
+  <p style="margin-bottom:0">The implant ID, date, six selected trait percentages, a short summary and the project signatures.</p>
+</div>
+<footer class="site-note"><span>Made by Cibelle · Neuralink is fictional :)</span></footer>
+</main></div>
+<script src="js/app.js"></script><script src="js/reports.js"></script></body></html>

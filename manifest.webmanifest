@@ -1,0 +1,10 @@
+{
+  "name": "RE:YOU \u2014 Neural Identity Interface",
+  "short_name": "RE:YOU",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#07070e",
+  "theme_color": "#0b0715",
+  "description": "A fictional interactive research prototype exploring identity expression and social expectations.",
+  "icons": []
+}
